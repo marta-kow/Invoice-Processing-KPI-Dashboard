@@ -1,4 +1,4 @@
-# 📄 Accounts Payable Performance Dashboard | Power BI
+# Accounts Payable Performance Dashboard | Power BI
 
 A two-page Power BI dashboard designed to monitor accounts payable operational performance, with invoice timeliness as the core KPI. Built to support both day-to-day operational monitoring and management-level reporting.
 
@@ -9,7 +9,7 @@ A two-page Power BI dashboard designed to monitor accounts payable operational p
 
 ---
 
-## 📊 Dashboard Structure
+## Dashboard Structure
 
 ### Page 1 - KPI Overview
 Focused on invoice processing timeliness - the primary indicator of AP operational efficiency.
@@ -20,12 +20,12 @@ Focused on invoice processing timeliness - the primary indicator of AP operation
 Deeper dive into invoice volume and rejection patterns.
 
 
-## 💡 Why This Dashboard?
+## Why This Dashboard?
 
 Timely invoice processing directly impacts supplier relationships, cash flow forecasting, and overall AP reliability. This dashboard surfaces bottlenecks early, allowing teams to act before issues escalate - translating raw AP data into clear, actionable insights for both operational and management audiences.
 
 ---
 
-## 🛠️ Tools
+## Tools
 - Power BI Desktop
 - Synthetic dataset generated for portfolio purposes
